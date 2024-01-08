@@ -1,4 +1,4 @@
-### # ## ### Phisics of Vehicles Advanced System by: Ronildo Façanha
+Phisics of Vehicles Advanced System by: Ronildo Façanha
 
 
 Advanced car system implemented in Unity
